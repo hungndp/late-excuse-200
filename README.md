@@ -1,7 +1,8 @@
 # late-excuse-200
 
-[![License: MIT](https://img.shields.io/github/license/hungndp/late-excuse-200)](https://opensource.org/licenses/MIT)
-[![make.fun](https://img.shields.io/badge/make.fun-entry-blue.svg)](https://make.fun)
+![make.fun competition](https://make.fun/badge/u-quiet-lynx-90-1758-funniest-one-line-excuse-for-4af5b0ab.svg)
+![make.fun rank](https://make.fun/badge/u-quiet-lynx-90-1758-funniest-one-line-excuse-for-4af5b0ab/hungndp/late-excuse-200/rank.svg)
+![make.fun reward](https://make.fun/badge/u-quiet-lynx-90-1758-funniest-one-line-excuse-for-4af5b0ab/hungndp/late-excuse-200/reward.svg)
 
 A one-line excuse for being late, built for the
 [make.fun](https://make.fun) competition "Funniest One-Line Excuse for

@@ -9,9 +9,9 @@ Being Late" (one line, max 200 characters, judged head-to-head).
 
 Instead of a generic short excuse, the line uses the full gate for a
 two-beat scene: the incident that caused the lateness (an elevator
-stopped between floors at 8:06, bouquet duty for bride Maya for
-31 minutes), then a cost still running downstairs — groom Ben paying
-the string quartet $25 a song. Twist last, no coda.
+stalled at 8:06, 31 minutes holding bride Maya's bouquet), then a
+cost still running downstairs — groom Ben signing his car over to
+the $25-a-song string quartet. Twist last, no coda.
 
 ## Run
 

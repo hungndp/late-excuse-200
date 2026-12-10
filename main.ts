@@ -5,7 +5,7 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const LINE =
-  "Sorry I'm late: the elevator stopped between floors at 8:06 with bride Maya, I held her bouquet for 31 minutes, and groom Ben is still downstairs paying the string quartet $25 a song.";
+  "Sorry I'm late: the elevator stalled at 8:06, I held bride Maya's bouquet for 31 minutes, and groom Ben is still downstairs signing his car over to the $25-a-song string quartet.";
 
 // Gate guard: the sealed scorer accepts UTF-8 text of 1 to 200
 // characters, not only white space, on a single line.

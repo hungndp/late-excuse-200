@@ -43,3 +43,34 @@ both runs wrote 183 characters, outputs byte-identical (`cmp` clean),
 
 Local repo on branch main, committed as
 hungndp <hungndp@users.noreply.github.com>. Not pushed (stage only).
+
+## v1.1 revision (2026-12-10, stage only)
+
+Cross-grade GRADE-20261210-2110-late200.md: 10/7/6/8/7, FIX-FIRST —
+elevator trope predictable, quartet cost static ($25/song bleed),
+"with bride Maya" clunky. Runner-up mechanisms from DRAFTS.md
+reconsidered (printer/badge, Grandma Pearl banking, Rosa balcony):
+less tropey premises, but weaker on the checklist — printer's cost
+is shredding, not a person paying; Grandma's causality (stayed on
+the call) is implied; Rosa leaves a logic hole (climbed down, left
+her up there). Kept the elevator scene and fixed the flagged seams:
+
+- Name integration smoothed: "with bride Maya, I held her bouquet"
+  → "I held bride Maya's bouquet" (name rides the possessive).
+- Final clause escalated from static bleed to personal cost:
+  "paying the string quartet $25 a song" → "signing his car over
+  to the $25-a-song string quartet" — the meter is still running
+  ("is still downstairs signing") and has now eaten Ben's car.
+- Two-beat structure, named parties (Maya, Ben), precise numbers
+  (8:06, 31 minutes, $25), twist last, no coda all preserved;
+  removing "late" still kills it as an excuse.
+
+### Final line v1.1 (178 chars)
+
+Sorry I'm late: the elevator stalled at 8:06, I held bride Maya's bouquet for 31 minutes, and groom Ben is still downstairs signing his car over to the $25-a-song string quartet.
+
+Tests: `node main.ts` twice with separate MAKEFUN_OUTPUT_DIR
+values — both wrote 178 characters, outputs byte-identical
+(`cmp` clean), 178 bytes, single line, inside the 1–200 gate.
+README scene description updated to match. No push, no bundle,
+no submit, seen.json untouched.

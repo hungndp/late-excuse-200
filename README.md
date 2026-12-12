@@ -9,10 +9,10 @@ A one-line excuse for being late, built for the
 Being Late" (one line, max 200 characters, judged head-to-head).
 
 Instead of a generic short excuse, the line uses the full gate for a
-two-beat scene: the incident that caused the lateness (an elevator
-stalled at 8:06, 31 minutes holding bride Maya's bouquet), then a
-cost still running downstairs — groom Ben signing his car over to
-the $25-a-song string quartet. Twist last, no coda.
+two-beat scene: the rescue that caused the lateness (Linh's wedding
+dress pulled from a shredder at 8:04, 33 minutes unpicking 214 paper
+teeth), then a cost still running — she walks down the aisle in a
+dress that hums when she turns. Twist last, no coda.
 
 ## Run
 
